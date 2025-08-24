@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Raleway', sans-serif;
+    background-color: #000; /* fundo escuro */
+    color: #fff;  
+    line-height: 1.6;
+    text-align: center;
+  }
+  
+  /* ===== Banner ===== */
+  .banner {
+    background: url(banner.png) no-repeat center center/cover,
+    linear-gradient(rgba(0, 0, 0, .6), rgba(49, 168, 221, .2), rgba(0, 0, 0, .6));
+    color: #fff;
+    padding: 80px 20px;
+    border-bottom: 1px solid #33A8DB80;
+  }
+  
+  .banner-content .logo img {
+    max-width: 150px;
+    margin-bottom: 20px;
+  }
+  
+  .banner h1 {
+    text-transform: uppercase;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color:#33A8DB;
+  }
+  
+  .banner p {
+    max-width: 500px;
+    margin: 0 auto 20px;
+    font-size: 1rem;
+    color: #c9c9c9;
+  }
+  
+  .banner button {
+    background-color: transparent;
+    color: #31A8DD;
+    padding: 12px 24px;
+    border-radius: 6px;
+    border-image: linear-gradient(#3BA1CD, #1572B7);
+    border-image-slice: 10;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  /* ===== Seção O que vou aprender ===== */
+  #course-content {
+    padding: 60px 20px;
+  }
+  
+  #course-content h2 {
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    color: #33A8DB;
+    margin-bottom: 15px;
+  }
+  
+  #course-content p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: #bbb;
+  }
+  
+  .modules-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .module {
+    background: #111;
+    border: 1px solid #2fd0f7;
+    padding: 15px;
+    border-radius: 90px;
+    font-size: 1rem;
+    transition: 0.3s;
+  }
+  
+  .module span {
+    font-weight: bold;
+    color: #2fd0f7;
+  }
+  
+  .module:hover {
+    background: #2fd0f7;
+    color: #000;
+  }
+  
+  /* ===== Transforme o mundo ===== */
+  #transform-world {
+    background: url(woman-code.png) no-repeat center center/cover;
+    border: 1px solid #33A8DB;
+    height: 560px;
+    padding: 200px;
+  }
+  
+  #transform-world p {
+    font-size: 2rem;
+    font-weight: bold;
+    max-width: 200px;
+    color: #fff;
+    text-transform: lowercase;
+    text-align: left;
+  }
+  
+  /* ===== Desafios profissionais ===== */
+  #professional-challenges {
+    padding: 60px 20px;
+  }
+  
+  #professional-challenges h2 {
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    color: #33A8DB;
+    margin-bottom: 30px;
+  }
+  
+  #professional-challenges img {
+    max-width: 600px;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  #professional-challenges p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #bbb;
+  }
+  
+  /* ===== Rodapé ===== */
+  footer {
+    padding: 40px 20px;
+    border-top: 1px solid #33A8DB80;
+  }
+  
+  footer .dio-logo {
+    max-width: 150px;
+    margin-bottom: 15px;
+  }
+  
+  footer p {
+    font-size: 0.9rem;
+    color: #aaa;
+  }
+  
+  footer a {
+    color: #2fd0f7;
+    text-decoration: none;
+  }
+  
